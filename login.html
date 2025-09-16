@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <!-- CUSTOME CSS  -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <!-- BOOTSTRAP CSS  -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FONT CSS  -->
+    <link href="assets/css/stylesheet.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="backgroundColor h-100 overflow-hidden">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container-fluid  p-0 px-md-5">
+                <div class="navbar-container">
+                    <!-- logo -->
+                    <div class="icon-nav"><a href="/"><img src="assets/images/svg/logo.svg" class="" alt="logo"></a></div>
+                    <!-- toggle button -->
+                    <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
+                      aria-label="Toggle navigation">
+                      <img src="assets/images/svg/toggle-img.svg" height="16" width="16">
+                    </button>
+                  </div>
+                  <!-- navbar list -->
+                <div class="collapse navbar-collapse justify-content-between" id="navbarTogglerDemo02">
+                    <div class="d-flex ms-auto me-0 navbar-list" style="gap: clamp(0.75rem, -0.1rem + 4.25vw, 5rem);">
+                        <ul class="navbar-nav scalable-gap-30-20 me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a href="index.html" aria-current="page" href="#home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="" href="#aboutUs">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="" href="#features">Features</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="" href="#pricing">Pricing</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="" href="#testimonials">Testimonials</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="" href="contactUs.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <div class="d-flex align-items-center gap-3">
+                            <button class="primary-button font-15 medium textColor">Signup</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- Login section -->
+        <section class="position-relative login-form-container h-100">
+            <img src="assets/images/svg/rightCircleEllipse.svg" class="rightEllipse-circle">
+            <div class="container text-white hero-container">
+                <div class="col-md-6 m-auto login-background scalable-gap-46-30 ">
+                    <div class="d-flex flex-column gap-2">
+                        <h1 class="mb-0 font-34 semibold">Login Your Account</h1>
+                        <p class="font-16 regular subTextColor mb-0">
+                            Sign in to your account and explore all features. Stay connected and never miss an update!
+                        </p>
+                    </div>
+                    <!-- Input number -->
+                    <div class="d-flex flex-column gap-2">
+                        <h3 class="font-14 medium mb-0 text-white">Phone Number</h3>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="country-code d-flex align-items-center gap-1">
+                                <img src="assets/images/svg/flag.svg" alt="India Flag" height="16">
+                                <select class="font-14 font-600 bg-transparent border-0 text-white"
+                                    aria-label="Default select example">
+                                    <option selected="" class="select_option textColor">+91</option>
+                                    <option value="1" class="select_option textColor">+44</option>
+                                    <option value="2" class="select_option textColor">+91</option>
+                                    <option value="3" class="select_option textColor">+94</option>
+                                </select>
+                            </div>
+
+                            <div class="phone-input country-code d-flex align-items-center gap-2 flex-fill">
+                                <img src="assets/images/svg/call.svg">
+                                <input type="text" placeholder="Enter number" class="font-16 regular text-white">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Button -->
+                    <a href="verifyOTP.html"
+                        class="primary-button font-15 medium textColor w-100 py-3 d-flex justify-content-center">Login</a>
+                </div>
+            </div>
+            <img src="assets/images/svg/leftEllipse.svg" class="leftBottom-circle">
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

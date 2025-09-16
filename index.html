@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Network</title>
+    <!-- CUSTOME CSS  -->
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <!-- BOOTSTRAP CSS  -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- FONT CSS  -->
+    <link href="assets/css/stylesheet.css" rel="stylesheet" />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper@8/swiper-bundle.min.css"
+    />
+    <!-- price slider -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="backgroundColor">
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+          <div class="navbar-container">
+            <!-- logo -->
+            <div class="icon-nav">
+              <a href="/"
+                ><img src="assets/images/svg/logo.svg" class="" alt="logo"
+              /></a>
+            </div>
+            <!-- toggle button -->
+            <button
+              class="navbar-toggler shadow-none"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarTogglerDemo02"
+              aria-controls="navbarTogglerDemo02"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <img
+                src="assets/images/svg/toggle-img.svg"
+                height="16"
+                width="16"
+              />
+            </button>
+          </div>
+          <!-- navbar list -->
+          <div
+            class="collapse navbar-collapse justify-content-between"
+            id="navbarTogglerDemo02"
+          >
+            <div
+              class="d-flex ms-auto me-0 navbar-list"
+              style="gap: clamp(0.75rem, -0.1rem + 4.25vw, 5rem)"
+            >
+              <ul class="navbar-nav scalable-gap-30-20 me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a
+                    href="index.html"
+                    class="active"
+                    aria-current="page"
+                    href="#home"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="" href="#aboutUs">About Us</a>
+                </li>
+                <li class="nav-item">
+                  <a class="" href="#features">Features</a>
+                </li>
+                <li class="nav-item">
+                  <a class="" href="#pricing">Pricing</a>
+                </li>
+                <li class="nav-item">
+                  <a class="" href="#testimonials">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                  <a class="" href="contactUs.html">Contact Us</a>
+                </li>
+              </ul>
+              <div class="d-flex align-items-center gap-3">
+                <a
+                  href="login.html"
+                  class="primary-button font-15 medium textColor"
+                  >Login</a
+                >
+                <!-- <button class="primary-button font-15 medium textColor">Signup</button> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- Hero section -->
+      <section class="hero-section" id="home">
+        <div class="container text-center hero-container">
+          <div class="d-flex flex-column scalable-gap-30-20">
+            <div class="d-flex flex-column gap-2 heading">
+              <h1 class="mb-0 font-52 medium">
+                Welcome to <span class="primaryColor">Open Network</span>
+              </h1>
+              <p class="font-18 regular subTextColor mb-0">
+                Join a Thriving Community & Connect with Like-Minded People
+              </p>
+            </div>
+            <div class="d-flex flex-column gap-4">
+              <h3 class="font-16 regular text-white mb-0 py-3">
+                App Available For
+              </h3>
+              <div class="d-flex justify-content-center gap-3">
+                <button
+                  class="btn rounded-pill border text-white px-4 py-2 d-flex align-items-center gap-2"
+                >
+                  Play Store
+                  <img
+                    src="./assets/images/android.png"
+                    alt="Android log"
+                    height="24"
+                    width="24"
+                  />
+                </button>
+                <button
+                  class="btn rounded-pill border text-white px-4 py-2 d-flex align-items-center gap-2"
+                >
+                  Apple Store
+                  <img
+                    src="./assets/images/iosicon.png"
+                    alt="Apple log"
+                    height="24"
+                    width="24"
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+          <img
+            class="hero-section-desktop-img"
+            src="./assets/images/mobile_pic.png"
+            alt=""
+          />
+        </div>
+      </section>
+      <!-- Users count -->
+      <section class="count-section theme py-5 m-0">
+        <div class="container">
+          <div class="row text-center text-white g-4">
+            <div class="col-lg-3 col-sm-6">
+              <div
+                class="d-flex flex-column align-items-start text-start gap-12"
+              >
+                <span class="font-52 medium">1M+</span>
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <h4 class="mb-0 regular font-20">Total Users</h4>
+                  <p class="mb-0 subTextColor font-16 regular">
+                    Growing network of active members & traders.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+              <div
+                class="d-flex flex-column align-items-start text-start gap-12"
+              >
+                <span class="font-52 medium">5M+</span>
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <h4 class="mb-0 regular font-20">Messages Exchanged</h4>
+                  <p class="mb-0 subTextColor font-16 regular">
+                    Growing network of active members & traders.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+              <div
+                class="d-flex flex-column align-items-start text-start gap-12"
+              >
+                <span class="font-52 medium">100K+</span>
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <h4 class="mb-0 regular font-20">Events & Trades</h4>
+                  <p class="mb-0 subTextColor font-16 regular">
+                    Growing network of active members & traders.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+              <div
+                class="d-flex flex-column align-items-start text-start gap-12"
+              >
+                <span class="font-52 medium">4.8/5</span>
+                <div class="d-flex flex-column align-items-start gap-2">
+                  <h4 class="mb-0 regular font-20">Rating</h4>
+                  <p class="mb-0 subTextColor font-16 regular">
+                    Growing network of active members & traders.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About us section -->
+      <section class="about-section position-relative" id="aboutUs">
+        <img src="assets/images/svg/rightEllipse.svg" class="right-circle" />
+        <div class="container text-center text-white pt-120">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading"
+          >
+            <button class="gradiant-button text-white">About Us</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">
+                Building Connections & Creating Value
+              </h2>
+              <p class="font-18 regular subTextColor mb-0">
+                A Community-Driven Platform for Engagement, Learning, and Growth
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-4 d-block d-md-none">
+              <img
+                class="w-100"
+                src="assets/images/about-bg-img-mobile.png"
+                alt=""
+              />
+            </div>
+            <div class="col-lg-8 text-start">
+              <div class="d-flex flex-column gap-3">
+                <p class="mb-0 font-20 medium">Who We Are</p>
+                <p class="mb-0 font-16 regular subTextColor">
+                  <span class="primaryColor">“</span>We are a thriving community
+                  platform designed to connect like-minded individuals, foster
+                  meaningful conversations, and provide a seamless Time Trading
+                  experience. Our mission is to build a space where people can
+                  collaborate, share knowledge, and grow together.<span
+                    class="primaryColor"
+                    >”</span
+                  >
+                </p>
+              </div>
+              <div class="what-we-do d-flex flex-column gap-3">
+                <p class="font-20 medium mb-0">What We Do</p>
+                <div class="row g-4 px-md-0 px-5">
+                  <div class="col-lg-5">
+                    <div
+                      class="d-flex justify-content-start text-center gap-2 about-card"
+                    >
+                      <img src="assets/images/svg/empower.svg" alt="" />
+                      <div class="text-start d-flex flex-column gap-2">
+                        <p class="text-start primaryColor font-20 regular mb-0">
+                          Empower Communities
+                        </p>
+                        <p class="font-16 regular subTextColor mb-0">
+                          Join topic-based discussions and engage in valuable
+                          conversations.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <div
+                      class="d-flex justify-content-start text-center gap-2 about-card"
+                    >
+                      <img src="assets/images/svg/timeTrading.svg" alt="" />
+                      <div class="text-start d-flex flex-column gap-2">
+                        <p class="text-start primaryColor font-20 regular mb-0">
+                          Facilitate Time Trading
+                        </p>
+                        <p class="font-16 regular subTextColor mb-0">
+                          Exchange skills and services using time as a currency.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <div
+                      class="d-flex justify-content-start text-center gap-2 about-card"
+                    >
+                      <img src="assets/images/svg/meetups.svg" alt="" />
+                      <div class="text-start d-flex flex-column gap-2">
+                        <p class="text-start primaryColor font-20 regular mb-0">
+                          Host Events & Meetups
+                        </p>
+                        <p class="font-16 regular subTextColor mb-0">
+                          Participate in local and online gatherings.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <div
+                      class="d-flex justify-content-start text-center gap-2 about-card"
+                    >
+                      <img src="assets/images/svg/security.svg" alt="" />
+                      <div class="text-start d-flex flex-column gap-2">
+                        <p class="text-start primaryColor font-20 regular mb-0">
+                          Ensure Security & Trust
+                        </p>
+                        <p class="font-16 regular subTextColor mb-0">
+                          Verified profiles for safe interactions.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 d-none d-md-block">
+              <img
+                class="w-100 p-4 pt-0"
+                src="./assets/images/backgroundImg.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Features -->
+      <!-- Community section -->
+      <section class="mb-4 features-section position-relative" id="features">
+        <img src="assets/images/svg/leftEllipse.svg" class="left-circle" />
+        <div class="container text-center text-white pt-120">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading"
+          >
+            <button class="gradiant-button text-white">Community</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">Community Features</h2>
+              <p class="font-18 regular subTextColor mb-0">
+                Connect, Engage, Grow Together
+              </p>
+            </div>
+          </div>
+          <div class="row gy-5 mx-0">
+            <div class="col-lg-7 text-start" id="features-list">
+              <div class="d-flex flex-column gap-3 features-card">
+                <div
+                  class="feature-section d-flex flex-column gap-2 active"
+                  id="feature1"
+                  data-index="0"
+                >
+                  <p class="font-20 medium community_heading mb-0">
+                    Professional Networking & Chapter Management
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Provides user profiles, meeting schedules, financial
+                    contributions, visitor tracking, group interactions,
+                    testimonials, and connection-building tools for seamless
+                    community engagement.
+                  </p>
+                </div>
+                <div
+                  class="feature-section d-flex flex-column gap-2"
+                  id="feature2"
+                  data-index="1"
+                >
+                  <p class="font-20 medium community_heading mb-0">
+                    Knowledge Sharing & Event Participation
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Enables users to discover, join, and engage in virtual and
+                    in-person events, fostering networking, knowledge-sharing,
+                    and professional growth.
+                  </p>
+                </div>
+                <div
+                  class="feature-section d-flex flex-column gap-2"
+                  id="feature3"
+                  data-index="2"
+                >
+                  <p class="font-20 medium community_heading mb-0">
+                    User Testimonials & Credibility
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Join and participate in public groups tailored to specific
+                    industries or interests, enabling seamless networking,
+                    knowledge sharing, and collaboration.
+                  </p>
+                </div>
+                <div
+                  class="feature-section d-flex flex-column gap-2"
+                  id="feature4"
+                  data-index="3"
+                >
+                  <p class="font-20 medium community_heading mb-0">
+                    Community Engagement & Networking
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Join and participate in public groups tailored to specific
+                    industries or interests, enabling seamless networking,
+                    knowledge sharing, and collaboration.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-lg-5 d-flex align-items-center justify-content-center justify-content-md-end"
+            >
+              <img
+                id="feature-image"
+                class="w-75"
+                src="./assets/images/community_image.png"
+                alt="Feature Image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Time Trading section -->
+      <section class="mb-4 features-section position-relative" id="features">
+        <img src="assets/images/svg/rightEllipse.svg" class="right-circle" />
+        <div class="container text-center text-white pt-120">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading"
+          >
+            <button class="gradiant-button text-white">Time Trading</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">Time Trading Features</h2>
+              <p class="font-18 regular subTextColor mb-0">
+                Connect, Engage, Grow Together
+              </p>
+            </div>
+          </div>
+          <div class="row gy-5 mx-0">
+            <div
+              class="col-lg-5 d-flex align-items-center justify-content-center justify-content-md-start time-trading-img"
+            >
+              <img
+                id="feature-image2"
+                class="w-75"
+                src="./assets/images/expert_profile.png"
+                alt="Feature Image"
+                style="aspect-ratio: 1 / 1"
+              />
+            </div>
+            <div class="col-lg-7 text-start" id="features-list2">
+              <div class="d-flex flex-column gap-3 features-card">
+                <div
+                  class="feature-section2 d-flex flex-column gap-2 active"
+                  id="feature1"
+                  data-index="0"
+                >
+                  <p class="font-20 medium testing_heading mb-0">
+                    Expert Profile & Skill Showcase
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Create a verified professional profile to display expertise,
+                    skills, reviews, and connections, allowing seamless
+                    networking and collaboration opportunities.
+                  </p>
+                </div>
+                <div
+                  class="feature-section2 d-flex flex-column gap-2"
+                  id="feature2"
+                  data-index="1"
+                >
+                  <p class="font-20 medium testing_heading mb-0">
+                    Seamless Chat & Consultation Booking
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Effortlessly connect with professionals through chat and
+                    book consultations instantly for expert guidance and
+                    collaboration.
+                  </p>
+                </div>
+                <div
+                  class="feature-section2 d-flex flex-column gap-2"
+                  id="feature3"
+                  data-index="2"
+                >
+                  <p class="font-20 medium testing_heading mb-0">
+                    Flexible Session Accessibility
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Easily join upcoming sessions with options for call, video
+                    call, or chat, ensuring seamless communication and
+                    engagement.
+                  </p>
+                </div>
+                <div
+                  class="feature-section2 d-flex flex-column gap-2"
+                  id="feature4"
+                  data-index="3"
+                >
+                  <p class="font-20 medium testing_heading mb-0">
+                    Immersive Video Interaction
+                  </p>
+                  <p class="subTextColor font-16 regular mb-0">
+                    Users can actively engage with expert video content,
+                    fostering dynamic learning and real-time interaction through
+                    reactions and insights.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Pricing section -->
+      <section class="mb-4 pricing-section position-relative" id="pricing">
+        <img src="assets/images/svg/leftEllipse.svg" class="left-circle" />
+        <div class="container text-white pt-120">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading text-center"
+          >
+            <button class="gradiant-button text-white">Pricing</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">
+                Affordable Pricing for Everyone
+              </h2>
+              <p class="font-18 regular subTextColor mb-0">
+                These pairings should guide users smoothly through your pricing
+                options
+              </p>
+            </div>
+          </div>
+          <!-- Owl Carousel -->
+          <div class="owl-carousel owl-theme">
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">30 Days Free Trial</h3>
+                    <h4 class="font-34 light">₹0</h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>Access to basic community features</li>
+                      <li>Limited event participation</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">Monthly</h3>
+                    <h4 class="font-34 light">
+                      ₹50 <sub class="font-18 regular subTextColor">/month</sub>
+                    </h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>Unlimited community access</li>
+                      <li>Full event participation</li>
+                      <li>Multiple profile customization options</li>
+                      <li>Priority support</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">Yearly</h3>
+                    <h4 class="font-34 light">
+                      ₹500 <sub class="font-18 regular subTextColor">/year</sub>
+                    </h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>All premium features</li>
+                      <li>Limited event participation</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">30 Days Free Trial</h3>
+                    <h4 class="font-34 light">₹0</h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>Access to basic community features</li>
+                      <li>Limited event participation</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">Monthly</h3>
+                    <h4 class="font-34 light">
+                      ₹50 <sub class="font-18 regular subTextColor">/month</sub>
+                    </h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>Unlimited community access</li>
+                      <li>Full event participation</li>
+                      <li>Multiple profile customization options</li>
+                      <li>Priority support</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+            <div class="item px-0 px-md-4">
+              <div class="pricing-card text-white d-flex flex-column">
+                <div class="d-flex flex-column gap-3">
+                  <div
+                    class="d-flex align-items-center justify-content-between price-heading"
+                  >
+                    <h3 class="font-24 mb-0 medium">Yearly</h3>
+                    <h4 class="font-34 light">
+                      ₹500 <sub class="font-18 regular subTextColor">/year</sub>
+                    </h4>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <h2 class="font-18 medium mb-0 subTextColor">Features</h2>
+                    <ul class="d-flex flex-column gap-3 font-16 regular">
+                      <li>All premium features</li>
+                      <li>Limited event participation</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                      <li>1 profile customization option</li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="subscribe-btn text-white font-18 medium">
+                  Subscribe Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Testimonials section -->
+      <section
+        class="mb-4 testimonials-section position-relative"
+        id="testimonials"
+      >
+        <img src="assets/images/svg/rightEllipse.svg" class="right-circle" />
+        <div class="container text-white pt-120 position-relative pb-5">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading text-center"
+          >
+            <button class="gradiant-button text-white">Testimonials</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">What Our Users Say</h2>
+              <p class="font-18 regular subTextColor mb-0">
+                Read what our customers have to say
+              </p>
+            </div>
+          </div>
+          <div class="slide-container swiper">
+            <div class="slide-content">
+              <div class="card-wrapper swiper-wrapper">
+                <div
+                  class="swiper-card swiper-slide"
+                  style="width: 553px; margin-right: 25px"
+                >
+                  <div class="d-flex flex-column gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <img
+                        src="assets/images/svg/user-profile.svg"
+                        class="testimonials-user-profile"
+                      />
+                      <div class="d-flex flex-column gap-1">
+                        <h3 class="mb-0 font-18 medium">John D</h3>
+                        <h4 class="font-14 regular subTextColor mb-0">
+                          Start Your Journey
+                        </h4>
+                      </div>
+                    </div>
+                    <div class="star-rating">
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star unfilled">&#9733;</span>
+                    </div>
+                  </div>
+                  <h5 class="mb-0 font-16 regular white">
+                    "I’ve met like-minded people and attended fantastic events.
+                    Highly recommended!"
+                  </h5>
+                </div>
+                <div
+                  class="swiper-card swiper-slide"
+                  style="width: 553px; margin-right: 25px"
+                >
+                  <div class="d-flex flex-column gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <img
+                        src="assets/images/svg/user-profile.svg"
+                        class="testimonials-user-profile"
+                      />
+                      <div class="d-flex flex-column gap-1">
+                        <h3 class="mb-0 font-18 medium">John D</h3>
+                        <h4 class="font-14 regular subTextColor mb-0">
+                          Start Your Journey
+                        </h4>
+                      </div>
+                    </div>
+                    <div class="star-rating">
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star unfilled">&#9733;</span>
+                    </div>
+                  </div>
+                  <h5 class="mb-0 font-16 regular white">
+                    "I’ve met like-minded people and attended fantastic events.
+                    Highly recommended!"
+                  </h5>
+                </div>
+                <div
+                  class="swiper-card swiper-slide"
+                  style="width: 553px; margin-right: 25px"
+                >
+                  <div class="d-flex flex-column gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <img
+                        src="assets/images/svg/user-profile.svg"
+                        class="testimonials-user-profile"
+                      />
+                      <div class="d-flex flex-column gap-1">
+                        <h3 class="mb-0 font-18 medium">John D</h3>
+                        <h4 class="font-14 regular subTextColor mb-0">
+                          Start Your Journey
+                        </h4>
+                      </div>
+                    </div>
+                    <div class="star-rating">
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star">&#9733;</span>
+                      <span class="star unfilled">&#9733;</span>
+                    </div>
+                  </div>
+                  <h5 class="mb-0 font-16 regular white">
+                    "I’ve met like-minded people and attended fantastic events.
+                    Highly recommended!"
+                  </h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-next swiper-navBtn"></div>
+          <div class="swiper-button-prev swiper-navBtn"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+      <!-- FAQs section -->
+      <section class="faqs-section position-relative" id="faq">
+        <img src="assets/images/svg/leftEllipse.svg" class="left-circle" />
+        <div class="container text-center text-white pt-120">
+          <div
+            class="d-flex flex-column align-items-center gap-3 section-heading"
+          >
+            <button class="gradiant-button text-white">FAQs</button>
+            <div class="d-flex flex-column gap-2 heading">
+              <h2 class="font-34 mb-0 semibold">
+                Got Questions? We’ve Got Answers
+              </h2>
+              <p class="font-18 regular subTextColor mb-0">
+                Find Quick Answers to Common Queries Below
+              </p>
+            </div>
+          </div>
+          <div class="accordion d-flex flex-column gap-4" id="accordionExample">
+            <div class="accordion-item">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+                <h2 class="accordion-header d-flex gap-3 font-20 regular">
+                  <span>01</span> Is the app free to use?
+                </h2>
+              </button>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <h5 class="mb-0 font-16 regular subTextColor px-4 text-start">
+                    Yes! Our app is free to download and use with basic features
+                    available for all users. However, we offer premium plans
+                    with additional benefits like exclusive community access,
+                    priority support, and advanced features. You can check our
+                    pricing section for more details.
+                  </h5>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                <h2 class="accordion-header d-flex gap-3 font-20 regular">
+                  <span>02</span> Is the app free to use?
+                </h2>
+              </button>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <h5 class="mb-0 font-16 regular subTextColor px-4 text-start">
+                    Yes! Our app is free to download and use with basic features
+                    available for all users. However, we offer premium plans
+                    with additional benefits like exclusive community access,
+                    priority support, and advanced features. You can check our
+                    pricing section for more details.
+                  </h5>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                <h2 class="accordion-header d-flex gap-3 font-20 regular">
+                  <span>03</span> Is the app free to use?
+                </h2>
+              </button>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <h5 class="mb-0 font-16 regular subTextColor px-4 text-start">
+                    Yes! Our app is free to download and use with basic features
+                    available for all users. However, we offer premium plans
+                    with additional benefits like exclusive community access,
+                    priority support, and advanced features. You can check our
+                    pricing section for more details.
+                  </h5>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseFour"
+                aria-expanded="false"
+                aria-controls="collapseFour"
+              >
+                <h2 class="accordion-header d-flex gap-3 font-20 regular">
+                  <span>04</span> Is the app free to use?
+                </h2>
+              </button>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <h5 class="mb-0 font-16 regular subTextColor px-4 text-start">
+                    Yes! Our app is free to download and use with basic features
+                    available for all users. However, we offer premium plans
+                    with additional benefits like exclusive community access,
+                    priority support, and advanced features. You can check our
+                    pricing section for more details.
+                  </h5>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseFive"
+                aria-expanded="false"
+                aria-controls="collapseFive"
+              >
+                <h2 class="accordion-header d-flex gap-3 font-20 regular">
+                  <span>05</span> Is the app free to use?
+                </h2>
+              </button>
+              <div
+                id="collapseFive"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <h5 class="mb-0 font-16 regular subTextColor px-4 text-start">
+                    Yes! Our app is free to download and use with basic features
+                    available for all users. However, we offer premium plans
+                    with additional benefits like exclusive community access,
+                    priority support, and advanced features. You can check our
+                    pricing section for more details.
+                  </h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Get the App Now section -->
+      <section class="mb-5 mb-md-4 app-section">
+        <div class="container text-center text-white pt-120">
+          <div class="row gy-4">
+            <div class="col-md-6">
+              <div
+                class="d-flex flex-column justify-content-center algn-items-center h-100"
+              >
+                <img
+                  src="assets/images/app-img-desktop.png"
+                  class="img-fluid app-mobile-img d-none d-md-block px-4"
+                />
+                <img
+                  src="assets/images/app-img-mobile.png"
+                  class="img-fluid app-mobile-img d-block d-md-none px-3"
+                />
+                <img
+                  src="assets/images/mobile-bottom-img.png"
+                  class="img-fluid app-mobile-bottom-img"
+                />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="pt-4 pt-md-5 app-download">
+                <div class="d-flex flex-column gap-4">
+                  <div class="d-flex flex-column gap-2 heading">
+                    <h2 class="font-34 mb-0 semibold">Get the App Now</h2>
+                    <p class="font-18 regular subTextColor mb-0">
+                      Join the Community & Start Your Journey Today
+                    </p>
+                  </div>
+                  <div class="d-flex flex-column gap-5">
+                    <div class="d-flex justify-content-center gap-3">
+                      <button
+                        class="btn rounded-pill border text-white px-4 py-2 d-flex align-items-center gap-2"
+                      >
+                        Play Store
+                        <img
+                          src="./assets/images/android.png"
+                          alt="Android log"
+                          height="24"
+                          width="24"
+                        />
+                      </button>
+                      <button
+                        class="btn rounded-pill border text-white px-4 py-2 d-flex align-items-center gap-2"
+                      >
+                        Apple Store
+                        <img
+                          src="./assets/images/iosicon.png"
+                          alt="Apple log"
+                          height="24"
+                          width="24"
+                        />
+                      </button>
+                    </div>
+                    <div class="d-flex justify-content-center gap-5">
+                      <div
+                        class="d-flex flex-column align-items-center justify-content-center gap-3"
+                      >
+                        <img
+                          src="assets/images/svg/qrcode.svg"
+                          class="qr-code img-fluid"
+                        />
+                        <h3
+                          class="d-flex align-items-center gap-1 mb-0 font-16 medium white"
+                        >
+                          <img
+                            src="assets/images/svg/android-svg.svg"
+                            height="24"
+                            width="24"
+                          />
+                          Android
+                        </h3>
+                      </div>
+                      <div
+                        class="d-flex flex-column align-items-center justify-content-center gap-3"
+                      >
+                        <img
+                          src="assets/images/svg/qrcode.svg"
+                          class="qr-code img-fluid"
+                        />
+                        <h3
+                          class="d-flex align-items-center gap-1 mb-0 font-16 medium white"
+                        >
+                          <img
+                            src="assets/images/svg/ios-svg.svg"
+                            height="24"
+                            width="24"
+                          />
+                          ios
+                        </h3>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Footer section -->
+      <footer class="footer-section text-white" id="footer-placeholde">
+        <div class="container-fluid">
+          <div class="row justify-content-between">
+            <!-- Logo & About -->
+            <div class="col-lg-4 col-md-6">
+              <div class="d-flex flex-column scalable-gap-16-12 p-3">
+                <img
+                  src="assets/images/svg/logo.svg"
+                  alt="Open Network Logo"
+                  class="footer-logo"
+                />
+                <p class="font-14 regular mb-0">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse
+                </p>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+              <div
+                class="d-flex flex-column scalable-gap-24-16 p-3 footer-list"
+              >
+                <h6 class="font-18 medium mb-0">Quick Links</h6>
+                <ul
+                  class="list-unstyled d-flex flex-column scalable-gap-16-12 mb-0 navbar-nav"
+                >
+                  <li>
+                    <a
+                      href="#home"
+                      class="footer-link font-14 regular text-white active"
+                      >Home</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#aboutUs"
+                      class="footer-link font-14 regular text-white"
+                      >About Us</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#features"
+                      class="footer-link font-14 regular text-white"
+                      >Features</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#testimonials"
+                      class="footer-link font-14 regular text-white"
+                      >Testimonials</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#pricing"
+                      class="footer-link font-14 regular text-white"
+                      >Pricing</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="contactUs.html"
+                      class="footer-link font-14 regular text-white"
+                      >Contact Us</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Learn More -->
+            <div class="col-lg-2 col-md-6">
+              <div
+                class="d-flex flex-column scalable-gap-24-16 p-3 footer-list"
+              >
+                <h6 class="font-18 medium mb-0">Learn More</h6>
+                <ul
+                  class="list-unstyled d-flex flex-column scalable-gap-16-12 mb-0 navbar-nav"
+                >
+                  <li>
+                    <a
+                      href="#faq"
+                      class="footer-link font-14 regular text-white"
+                      >FAQs</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="termsConditions.html"
+                      class="footer-link font-14 regular text-white"
+                      >Terms & Conditions</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="privacyPolicy.html"
+                      class="footer-link font-14 regular text-white"
+                      >Privacy And Policy</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="col-lg-3 col-md-6">
+              <div class="d-flex flex-column scalable-gap-24-16 p-3">
+                <h6 class="font-18 medium mb-0">Follow Us</h6>
+                <div class="d-flex scalable-gap-16-12">
+                  <a
+                    href="#"
+                    class="d-flex justify-content-center align-items-center footer-icon"
+                  >
+                    <img src="assets/images/svg/twitter.svg" height="14" />
+                  </a>
+                  <a
+                    href="#"
+                    class="d-flex justify-content-center align-items-center footer-icon"
+                  >
+                    <img src="assets/images/svg/instagram.svg" height="14" />
+                  </a>
+                  <a
+                    href="#"
+                    class="d-flex justify-content-center align-items-center footer-icon"
+                  >
+                    <img src="assets/images/svg/linkdin.svg" height="14" />
+                  </a>
+                  <a
+                    href="#"
+                    class="d-flex justify-content-center align-items-center footer-icon"
+                  >
+                    <img src="assets/images/svg/fackbook.svg" height="14" />
+                  </a>
+                  <a
+                    href="#"
+                    class="d-flex justify-content-center align-items-center footer-icon"
+                  >
+                    <img src="assets/images/svg/youtube.svg" height="14" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/navbar-active.js"></script>
+
+    <!-- Pricing -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
+      integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <script>
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 24,
+        nav: true,
+        dots: false,
+        responsive: {
+          0: {
+            items: 1,
+          },
+          600: {
+            items: 2,
+          },
+          1000: {
+            items: 3,
+          },
+        },
+      });
+    </script>
+    <!-- Testimonials -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+    <script>
+      var swiper = new Swiper(".slide-content", {
+        slidesPerView: 2,
+        spaceBetween: 30,
+        loop: true,
+        centeredSlides: true,
+        fade: true,
+        grabCursor: true,
+
+        autoplay: {
+          delay: 3000, // Time between slides (in ms)
+          disableOnInteraction: false, // Keeps autoplay running even after user interaction
+        },
+
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+          dynamicBullets: true,
+        },
+
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+          },
+          520: {
+            slidesPerView: 2,
+          },
+          768: {
+            slidesPerView: 3,
+          },
+        },
+      });
+    </script>
+
+    <!-- Community Features & Time Trading Features tabs  -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        function setupFeatureObserver(
+          containerId,
+          sectionClass,
+          imageId,
+          imageMap
+        ) {
+          const container = document.getElementById(containerId);
+          const sections = container.querySelectorAll("." + sectionClass);
+          const image = document.getElementById(imageId);
+
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  sections.forEach((s) => s.classList.remove("active"));
+                  entry.target.classList.add("active");
+
+                  const index = entry.target.getAttribute("data-index");
+                  if (imageMap[index]) {
+                    image.src = imageMap[index];
+                  }
+                }
+              });
+            },
+            {
+              root: container,
+              threshold: 0.6,
+            }
+          );
+
+          sections.forEach((section) => {
+            observer.observe(section);
+            section.addEventListener("click", () => {
+              sections.forEach((s) => s.classList.remove("active"));
+              section.classList.add("active");
+
+              const index = section.getAttribute("data-index");
+              if (imageMap[index]) {
+                image.src = imageMap[index];
+              }
+            });
+          });
+        }
+
+        // Setup for first feature list
+        setupFeatureObserver(
+          "features-list",
+          "feature-section",
+          "feature-image",
+          {
+            0: "./assets/images/community_image.png",
+            1: "./assets/images/knowledge_sharing.png",
+            2: "./assets/images/testimonials.png",
+            3: "./assets/images/engagement_networking.png",
+          }
+        );
+
+        // Setup for second feature list
+        setupFeatureObserver(
+          "features-list2",
+          "feature-section2",
+          "feature-image2",
+          {
+            0: "./assets/images/expert_profile.png",
+            1: "./assets/images/seamless_chat.png",
+            2: "./assets/images/flexible_session.png",
+            3: "./assets/images/immersive_video.png",
+          }
+        );
+      });
+    </script>
+  </body>
+</html>
